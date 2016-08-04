@@ -1,1 +1,0 @@
-This is a short user guide for Thesis management system project.
