@@ -1,0 +1,1 @@
+The most important use case for Thesis portal management is for students to apply for a topic, obviously. Here comes a short guide on how to search and apply for a topic.
